@@ -1,0 +1,11 @@
+# 运行时生成的文件
+boss_key.log
+boss_key.pid
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
