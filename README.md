@@ -204,9 +204,6 @@ A：桌面、任务栏等系统窗口没有标题或不可见，程序会主动�
 **Q：换电脑后 exe 打不开？**
 A：Qt 上位机需要同目录的 Qt DLL。重新运行一次 `windeployqt` 即可补齐依赖。
 
-**Q：exe 图标看着还是旧的？**
-A：Windows 会缓存文件图标。删除 `%LOCALAPPDATA%\IconCache.db` 及 `%LOCALAPPDATA%\Microsoft\Windows\Explorer\iconcache_*.db` 后重启资源管理器即可刷新（exe 内嵌图标本身已是新的）。
-
 ---
 
 ## :warning: 免责声明
