@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>fish.ico</file>
+        <file>fish.png</file>
+    </qresource>
+</RCC>

@@ -1,10 +1,23 @@
 # 运行时生成的文件
 boss_key.log
 boss_key.pid
+boss_key_status.json
+boss_key_cmd.txt
+boss_key_config.json
 
 # Python 缓存
 __pycache__/
 *.py[cod]
+
+# Qt 构建产物
+上位机/build/
+*.o
+moc_*.cpp
+qrc_*.cpp
+Makefile
+Makefile.*
+*.Debug
+*.Release
 
 # Windows 系统文件
 Thumbs.db
